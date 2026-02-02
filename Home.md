@@ -1,11 +1,11 @@
 > Information on detailed, platform specific Python/pip install instructions, will go here. As I daily Windows, I can only provide accurate instructions for that. In the meantime, check out <a href="https://www.python.org/downloads/">Python download page</a>, This <a href="https://www.reddit.com/r/MacOS/comments/1azfi6k/pythons_path_on_macos/">thread</a> on adding Python to your path on MacOS.
 
-# This landing page is here to further assist the installation process. 
+## This landing page is here to further assist the installation process. 
 
-## Windows
-If you haven't downloaded python 3.11.9 or greater, head <a href="https://www.python.org/downloads/">here</a>.
+### Windows:
+> If you haven't downloaded python 3.11.9 or greater, head <a href="https://www.python.org/downloads/">here</a>.
 
-Adding Python to your windows **PATH** requires administrator permissions.
+> Adding Python to your windows **PATH** requires administrator permissions.
 
 To locate Python, you can type the following in powershell/command prompt:
 
