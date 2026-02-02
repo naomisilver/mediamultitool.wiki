@@ -1,6 +1,6 @@
 > Information on detailed, platform specific Python/pip install instructions, will go here. As I daily Windows, I can only provide accurate instructions for that. In the meantime, check out <a href="https://www.python.org/downloads/">Python download page</a>, This <a href="https://www.reddit.com/r/MacOS/comments/1azfi6k/pythons_path_on_macos/">thread</a> on adding Python to your path on MacOS.
 
-## This landing page is here to further assist the installation process. 
+## Detailed installation instructions
 
 ### Windows:
 > If you haven't downloaded python 3.11.9 or greater, head <a href="https://www.python.org/downloads/">here</a>.
