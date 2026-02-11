@@ -30,19 +30,22 @@ Converts provided CSV file into a m3u8 file of name [Playlist name] in the CSV f
 **Syntax**:
 
 ```
-mmt playlist [INPUT_PATH] [OUTPUT_PATH]
+mmt playlist [INPUT_PATH] [-o OUTPUT_PATH]
 ```
 
 **Example**:
 
 ```
-mmt playlist "/path/to/input_csv.csv"
-mmt playlist -r "/path/to/input_csv_directory" "/path/to/output_location"
+mmt p "/path/to/input_csv.csv"
+mmt p -r "/path/to/input_csv_directory" -o "/path/to/output_location"
+mmt p "/path/to/csv file 1" "/path/to/csv file 2"
 ```
 
-Input path, as you'd expect is required but output path is not. Without an output_path provided, it will use the input directory as the output location
+Input path, as you'd expect is required but output path is not. Without an output_path provided, it will use the value provided in the config for `default_output`
 
 `-r` is required when pointing to a directory of `.csv` files
+
+`-o` is required when providing a custom output location
 
 ---
 
